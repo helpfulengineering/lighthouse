@@ -3422,5 +3422,17 @@
       "progressiveWebApp": 25,
       "seo": 75
     }
+  },
+  {
+    "url": "https://helpfulengineering.org",
+    "localReport": "/tmp/artifacts/report-1795393786746.html",
+    "emulatedFormFactor": "desktop",
+    "scores": {
+      "accessibility": 84,
+      "bestPractices": 92,
+      "performance": 82,
+      "progressiveWebApp": 25,
+      "seo": 92
+    }
   }
 ]
